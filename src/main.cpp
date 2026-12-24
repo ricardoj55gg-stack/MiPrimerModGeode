@@ -21,10 +21,9 @@ class $modify(RandomChaosLayer, PlayLayer) {
 
         if (m_fields->timer <= 0.f) {
             Notification::create(
-                "GD RANDOM CHAOS",
-                "¡Nuevo modificador!",
-                NotificationIcon::Info
-            )->show();
+    "GD RANDOM CHAOS: ¡Nuevo modificador!",
+    NotificationIcon::Info
+)->show();
 
             m_fields->timer = 10.f;
         }
