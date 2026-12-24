@@ -1,0 +1,12 @@
+
+{
+  "geode": "v6.1.0",
+  "gd": {
+    "android": "2.2091"
+  },
+  "id": "ricardoj55gg.miprimermodgeode",
+  "name": "MiPrimerModGeode",
+  "version": "v1.0.0",
+  "developer": "Ricardo",
+  "description": "Mi primer mod para Geometry Dash Android."
+}
