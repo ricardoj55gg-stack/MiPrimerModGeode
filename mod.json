@@ -1,11 +1,15 @@
+
 {
-  "geode": "6.1.0",
-  "gd": {
-    "android": "2.2091"
-  },
-  "id": "ricardoj55gg.gdrandomchaos",
-  "name": "GD Random Chaos",
-  "version": "v1.0.0",
-  "developer": "Ricardo",
-  "description": "A random chaos mod for Geometry Dash."
+    "geode": "v6.1.0",
+    "gd": {
+        "win": "2.2091"
+    },
+    "id": "ricardoj55gg.gdrandomchaos",
+    "name": "GD RANDOM CHAOS",
+    "version": "v1.0.0",
+    "developer": "Ricardo",
+    "description": "Random modifiers that make Geometry Dash increasingly chaotic.",
+    "tags": [
+        "gameplay"
+    ]
 }
